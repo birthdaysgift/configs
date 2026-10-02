@@ -12,6 +12,9 @@ vim.keymap.set('n', '<C-o>', '<C-o>zz')
 vim.keymap.set('n', '<C-i>', '<C-i>zz')
 
 
+vim.keymap.set("n", "<leader>r", ":luafile %<CR>")
+
+
 vim.keymap.set("n", "<leader>X", "<cmd>!chmod +x %<CR>", { silent = true })
 
 -- quickfix list navigation
